@@ -1,0 +1,12 @@
+langchain
+langchain-openai
+python-dotenv
+streamlit
+
+set up steps
+step 1: create folder
+step 2: open vs code inside the folder
+step 3:create a virtual environment
+         Python -m venv vnv(name)
+step 4: activate the virtual environment
+         .\venv\Scripts\Activate.ps1
